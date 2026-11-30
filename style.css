@@ -216,6 +216,19 @@ th { font-weight: 600; color: var(--muted); font-size: .86rem; background: var(-
 .faq h2 { margin-top: 40px !important; }
 .faq h2:first-of-type { border-top: 0; padding-top: 0; margin-top: 0 !important; }
 
+/* Small pages (What's new) and the version line under the download button */
+.page-narrow { max-width: 46rem; padding-top: 56px; padding-bottom: 96px; }
+.page-head { margin-bottom: 32px; }
+.page-head p { color: var(--muted); font-size: 1.12rem; margin: 14px 0 0; }
+.release { border-top: 1px solid var(--line); padding: 28px 0 8px; }
+.release h2 { font-size: 1.5rem; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.release .tag { margin: 0; }
+.rel-date { color: var(--muted); margin: 6px 0 0; font-size: .95rem; }
+.release ul { padding-left: 1.2em; margin: 14px 0 0; }
+.release li { margin: 8px 0; }
+.page-foot-note { margin-top: 32px; color: var(--muted); }
+.get-version { font-size: .95rem; color: rgba(255, 255, 255, .9) !important; margin: -6px 0 14px !important; }
+
 /* ===== User guide: laid out like the Feature Guide PDF ===== */
 .manual { background: var(--viewer); padding: 40px 0 96px; }
 .manual-grid { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 40px; align-items: start; }
