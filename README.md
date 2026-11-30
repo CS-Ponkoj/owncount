@@ -10,9 +10,9 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 
 | File | What it is |
 |---|---|
-| `index.html` | Home: what OwnCount is, screenshots, where data is kept, how to get it |
-| `guides/*.html` | Short user guides (the list and order are in `tools/layout.py`) |
-| `guides/user-guide.html` | Complete user guide, **made by `tools/build-user-guide.py`** from the app's Feature Guide source. Don't edit by hand |
+| `index.html` | Home: hero with the app on PC and phone, key facts, features (each links to its user guide section), where data is kept, help, download |
+| `guides/index.html`, `guides/*.html` | Quick start: seven short guides (the list and order are in `tools/layout.py`) |
+| `guides/user-guide.html` | **User guide** (main menu), laid out like the Feature Guide PDF: cover, contents sidebar, numbered sections, Print or save as PDF. **Made by `tools/build-user-guide.py`** from the app's Feature Guide source. Don't edit by hand |
 | `faq.html` | Questions and answers |
 | `privacy.html` | Privacy policy (linked from Google's consent screen) |
 | `404.html` | Page not found |

@@ -12,169 +12,179 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
 <script src="site.js" defer></script>
 <!-- /site:head -->
 </head>
-<body>
+<body class="home">
 <!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="wrap">
-  <a class="brand" href="index.html"><img src="img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
-  <nav class="site-nav" aria-label="Main"><a href="guides/index.html">Guides</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a></nav>
+<header class="site-head"><div class="wrap head-row">
+  <a class="brand" href="index.html"><img src="img/logo-64.png" alt="" width="32" height="32"><span>OwnCount</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="site-nav" id="site-menu" aria-label="Main"><a href="index.html#features">Features</a><a href="guides/user-guide.html">User guide</a><a href="guides/index.html">Quick start</a><a href="faq.html">FAQ</a><a class="btn btn-primary btn-sm" href="index.html#get">Download</a></nav>
 </div></header>
 <!-- /site:header -->
 
 <main id="main">
   <section class="hero">
-    <div class="wrap">
-      <div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge">Free while in testing</p>
         <h1>Close every location's day in under a minute.</h1>
-        <p class="lead">OwnCount takes the place of the shop spreadsheet. Enter each location's card, cash and other sales at closing, add expenses when you pay them, and your profit by month and by location is worked out for you.</p>
+        <p class="lead">OwnCount takes the place of the shop spreadsheet. Enter each location's card, cash and Zelle sales at closing, add expenses when you pay them, and see your profit by month and by location, worked out for you.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#get">Get OwnCount</a>
-          <a class="btn btn-quiet" href="guides/getting-started.html">Read the getting started guide</a>
+          <a class="btn btn-primary btn-lg" href="#get">Download for Android</a>
+          <a class="btn btn-quiet btn-lg" href="guides/user-guide.html">Read the user guide</a>
         </div>
-        <p class="hero-note">For Android phones, with a Windows app coming later. Free while in testing.</p>
+        <p class="hero-note">Android phones and tablets. A Windows app is coming later.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="device-pc"><div class="pc-bar"><i></i><i></i><i></i></div><img src="img/pc-app-home.png" alt="" width="1280" height="860"></div>
+        <div class="device-phone"><img src="img/app-home.png" alt="" width="412" height="915"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Key facts">
+    <div class="wrap facts-grid">
+      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><p><b>No servers</b>Your numbers never reach us</p></div>
+      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg><p><b>Your own Google Drive</b>Backup and sync, if you want it</p></div>
+      <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><p><b>Works offline</b>Saved on the device first</p></div>
+      <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><p><b>Excel and Google Sheets</b>Copies kept up to date</p></div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Everything a shop owner checks, in one app</h2>
+        <p>Made together with a phone repair shop that runs several locations and used to keep its numbers in Excel.</p>
       </div>
 
-      <div class="closing" data-closing role="img" aria-label="Example: Today's closing card with four locations closed and a month's profit of $61,913">
-        <div class="closing-top">
-          <h2>Today's closing <span class="date">Friday, November 27</span></h2>
-          <span class="count"><b data-count>4</b> of 4 closed</span>
+      <div class="feature">
+        <div class="feature-art"><div class="phone-frame"><img src="img/app-close.png" alt="Daily close for Mall South with the saved total and the choice to add new sales or update the full-day total" width="412" height="915" loading="lazy"></div></div>
+        <div class="feature-copy">
+          <h3>Close each location in a minute</h3>
+          <p>Type the card, cash and Zelle totals and the number of repairs. When you close, OwnCount moves you on to the next location until the whole day is done.</p>
+          <ul class="checks">
+            <li>Save during the day, then close at night</li>
+            <li>Add new sales or update the full-day total, so nothing is counted twice</li>
+            <li>Missed days are shown, with a button to fill them in</li>
+          </ul>
+          <a class="more" href="guides/user-guide.html#daily-close">Daily close in the user guide</a>
         </div>
-        <div class="bar" aria-hidden="true">
-          <span class="on" style="--c: var(--loc1)"></span><span class="on" style="--c: var(--loc2)"></span><span class="on" style="--c: var(--loc3)"></span><span class="on" style="--c: var(--loc4)"></span>
+      </div>
+
+      <div class="feature flip">
+        <div class="feature-art"><div class="phone-frame"><img src="img/app-home-location.png" alt="Dashboard for one location, in that location's colour" width="412" height="915" loading="lazy"></div></div>
+        <div class="feature-copy">
+          <h3>Know your profit on any day</h3>
+          <p>The dashboard shows profit, sales and costs for a day, a month, a year or any dates you pick, for all locations or one, compared with the period before.</p>
+          <ul class="checks">
+            <li>Shared costs like rent and wages split across locations for you</li>
+            <li>How customers paid, top costs and what you owe suppliers</li>
+            <li>Today's closing: which locations are done</li>
+          </ul>
+          <a class="more" href="guides/user-guide.html#dashboard">The dashboard in the user guide</a>
         </div>
-        <ul class="rows" aria-hidden="true">
-          <li><span class="dot" style="--c: var(--loc1)"></span><span class="name">Mall North</span><span class="pill done num">$1,868</span></li>
-          <li><span class="dot" style="--c: var(--loc2)"></span><span class="name">Mall South</span><span class="pill done num">$2,380</span></li>
-          <li><span class="dot" style="--c: var(--loc3)"></span><span class="name">Repair Desk</span><span class="pill done num">$940</span></li>
-          <li><span class="dot" style="--c: var(--loc4)"></span><span class="name">Supercenter Kiosk</span><span class="pill done num">$1,232</span></li>
-        </ul>
-        <div class="profit" aria-hidden="true">
-          <div><small>Profit in November so far</small><span class="num">$61,913</span></div>
-          <div class="side">Sales minus costs<br>63% margin</div>
+      </div>
+
+      <div class="feature wide">
+        <div class="feature-copy">
+          <h3>Your old spreadsheet, filled in for you</h3>
+          <p>Reports show the same rows a shop keeps in Excel: money in by payment method, money out by category, and profit. Switch between months, quarters and years, or see each location on its own.</p>
+          <ul class="checks">
+            <li>Export to Excel any time</li>
+            <li>A Google Sheet in your Drive, kept up to date</li>
+            <li>Import past months from your old workbook</li>
+          </ul>
+          <a class="more" href="guides/user-guide.html#reports">Reports in the user guide</a>
+        </div>
+        <div class="feature-art"><div class="pc-frame"><div class="pc-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/pc-app-reports.png" alt="Reports on a PC: the classic sheet with money in, money out and profit by month" width="1280" height="860" loading="lazy"></div></div>
+      </div>
+
+      <div class="feature flip">
+        <div class="feature-art"><div class="phone-frame"><img src="img/app-activity-deleted.png" alt="Activity timeline with a deleted entry that can still be undone" width="412" height="915" loading="lazy"></div></div>
+        <div class="feature-copy">
+          <h3>Mistakes are easy to fix</h3>
+          <p>Every sale, expense and supplier payment is in the Activity timeline. Tap one to change it. Delete something by mistake and you can bring it back for 48 hours.</p>
+          <ul class="checks">
+            <li>Undo right after every save</li>
+            <li>Deleting always asks twice</li>
+            <li>A change history for every day</li>
+          </ul>
+          <a class="more" href="guides/user-guide.html#activity">Activity in the user guide</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="block">
+  <section class="privacy-band">
     <div class="wrap">
-      <div class="block-head">
-        <h2>A day with OwnCount</h2>
-        <p>Made together with a phone repair shop that runs several locations and used to keep its numbers in Excel. The adding up that used to happen at month end now takes a minute each night.</p>
-      </div>
-      <ol class="day">
-        <li><h3>Open the shop</h3><p>The home screen shows what still needs doing: today's locations to close, and any day you missed.</p></li>
-        <li><h3>Pay a bill</h3><p>Rent, parts, wages: tap +, enter the amount and pick the category. Shared costs are split across locations for you.</p></li>
-        <li><h3>Close each location</h3><p>Type the card, cash and Zelle totals and the number of repairs. OwnCount moves you on to the next location.</p></li>
-        <li><h3>See where you stand</h3><p>Profit for the day, month and year, by location, with the same rows as your old spreadsheet.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="block-head">
-        <h2>Everything a shop owner checks, on one phone</h2>
-        <p>Pictures from the app with a sample shop and made-up numbers.</p>
-      </div>
-      <div class="screens">
-        <figure><div class="phone"><img src="img/app-home.png" alt="Dashboard: profit this month, sales, costs and today's closing" width="412" height="915" loading="lazy"></div>
-          <figcaption><b>Dashboard</b>Profit, sales and costs, compared with last month.</figcaption></figure>
-        <figure><div class="phone"><img src="img/app-close.png" alt="Daily close for Mall South with the day's saved total and two choices for adding more" width="412" height="915" loading="lazy"></div>
-          <figcaption><b>Daily close</b>Add sales during the day, or update the full-day total. Nothing is counted twice.</figcaption></figure>
-        <figure><div class="phone"><img src="img/app-reports.png" alt="Reports: the classic sheet by quarter" width="412" height="915" loading="lazy"></div>
-          <figcaption><b>Reports</b>The classic sheet by month, quarter or year, and profit per location.</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="block-head">
+      <div class="section-head">
         <h2>Your numbers stay yours</h2>
         <p>OwnCount has no servers and no accounts of its own. Your shop's numbers are kept in places you own, and nowhere else.</p>
       </div>
       <div class="places">
-        <div><span class="tag">Always</span><h3>On your phone or PC</h3><p>Everything you enter is saved on the device first, so the app works without internet.</p></div>
-        <div><span class="tag">If you turn it on</span><h3>In your own Google Drive</h3><p>A backup, a Google Sheet of all your numbers, and sync between your phone and PC. OwnCount can only see the files it made.</p></div>
-        <div><span class="tag">If you choose a folder</span><h3>In a folder you pick</h3><p>An Excel copy and a backup file, written after every save. On Windows it's Documents\OwnCount.</p></div>
+        <div><span class="tag">Always</span><h3>On your phone</h3><p>Everything you enter is saved on the device first, so the app works without internet.</p></div>
+        <div><span class="tag">If you turn it on</span><h3>In your own Google Drive</h3><p>A backup, a Google Sheet of all your numbers, and sync between your devices. OwnCount can only see the files it made.</p></div>
+        <div><span class="tag">If you choose a folder</span><h3>In a folder you pick</h3><p>An Excel copy and a backup file, written after every save.</p></div>
       </div>
-      <ul class="nots">
-        <li>No ads or tracking</li>
-        <li>Nothing sent to us</li>
-        <li>Open your numbers in Excel or Google Sheets any time</li>
-      </ul>
-      <p style="margin-top:22px"><a href="privacy.html">Read the privacy policy</a></p>
+      <p class="band-link"><a href="privacy.html">Read the privacy policy</a></p>
     </div>
   </section>
 
-  <section class="block">
-    <div class="wrap split">
-      <div>
-        <h2>On the phone at the counter, on the PC in the back office</h2>
-        <p style="color:var(--muted);margin-top:14px">The same app is made for Android and Windows; the Windows download is coming later. With Google Drive turned on, both show the same numbers.</p>
-        <ul>
-          <li>Keyboard shortcuts on the PC: <kbd>C</kbd> to close the day, <kbd>N</kbd> for a new expense</li>
-          <li>Light and dark mode</li>
-          <li>Made for phones from a Pixel to a Galaxy Z Fold</li>
-        </ul>
-      </div>
-      <div class="pc"><div class="pc-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="img/pc-app-home.png" alt="OwnCount on a Windows PC: dashboard with a sidebar" width="1280" height="860" loading="lazy"></div>
-    </div>
-  </section>
-
-  <section class="block">
+  <section class="help-band">
     <div class="wrap">
-      <div class="block-head">
-        <h2>Guides</h2>
-        <p>Step-by-step help for every part of the app.</p>
+      <div class="section-head">
+        <h2>Help when you need it</h2>
       </div>
-      <!-- site:guide-list -->
-<ul class="guide-list"><li><a href="guides/getting-started.html"><h3>Getting started</h3><p>Install OwnCount, create your shop and choose where your data is kept.</p></a></li><li><a href="guides/daily-close.html"><h3>Close the day</h3><p>Enter each location&#x27;s card, cash and other sales, then close the day.</p></a></li><li><a href="guides/expenses-suppliers.html"><h3>Expenses and suppliers</h3><p>Record rent, parts and wages, and keep track of what you owe suppliers.</p></a></li><li><a href="guides/dashboard-reports.html"><h3>Dashboard and reports</h3><p>Read your profit by day, month and location, and export to Excel.</p></a></li><li><a href="guides/activity.html"><h3>Fix or undo an entry</h3><p>Change, delete and bring back entries from the Activity timeline.</p></a></li><li><a href="guides/backup-devices.html"><h3>Backup and a second device</h3><p>Google Drive backup, your phone and PC together, and a new phone.</p></a></li><li><a href="guides/settings.html"><h3>Settings and old records</h3><p>Locations, employees, appearance, importing past months, updating the app.</p></a></li><li><a href="guides/user-guide.html"><h3>Complete user guide</h3><p>Every screen, field, button and message in one page, to read through or search.</p></a></li></ul>
-<!-- /site:guide-list -->
+      <div class="help-grid">
+        <a class="help-card primary" href="guides/user-guide.html">
+          <h3>User guide</h3>
+          <p>Every screen, field, button and message, with pictures. Read it through, jump to a section, or save it as a PDF.</p>
+          <span class="cta">Open the user guide</span>
+        </a>
+        <a class="help-card" href="guides/index.html">
+          <h3>Quick start</h3>
+          <p>Seven short guides: install, close the day, expenses, reports, fixing mistakes, backup and settings.</p>
+          <span class="cta">See the quick start guides</span>
+        </a>
+        <a class="help-card" href="faq.html">
+          <h3>FAQ</h3>
+          <p>Cost, where your data is kept, working offline, a lost phone, and more.</p>
+          <span class="cta">Read the FAQ</span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="get">
-    <div class="wrap">
-      <div class="block-head">
+  <section class="get-band" id="get">
+    <div class="wrap get-grid">
+      <div class="get-copy">
         <h2>Get OwnCount</h2>
-        <p>OwnCount is in testing and isn't in the app stores yet, so you install it from here.</p>
+        <p>OwnCount is in testing and isn't in the app stores yet. Open this page on your Android phone and tap the button. On the page that opens, tap the file ending in <code>.apk</code>.</p>
+        <a class="btn btn-light btn-lg" href="https://github.com/CS-Ponkoj/owncount/releases/latest">Download for Android</a>
+        <p class="get-note">Always the newest version. After installing, updates come from inside the app: Settings, Update app. A Windows app is coming later.</p>
       </div>
-      <div class="get">
-        <div class="get-main">
-          <h3>Android phone or tablet</h3>
-          <p>Open this page on the phone and tap the button. On the page that opens, tap the file ending in <code>.apk</code> to download it.</p>
-          <a class="btn btn-primary" href="https://github.com/CS-Ponkoj/owncount/releases/latest">Download for Android</a>
-          <p class="small">Always the newest version. After installing, updates come from inside the app: Settings, Update app.</p>
-          <ol class="steps-small">
-            <li>Open the downloaded file. The first time, Android asks to allow installs from your browser: tap <span class="ui">Settings</span>, turn on <span class="ui">Allow from this source</span>, go back.</li>
-            <li>Tap <span class="ui">Install</span>, then <span class="ui">Open</span>.</li>
-            <li>Follow <a href="guides/getting-started.html#first-run">Getting started</a> to set up your shop.</li>
-          </ol>
-        </div>
-        <div class="get-side">
-          <h3>Windows PC</h3>
-          <p>A Windows app is coming later. Email us if you'd like to hear when it's ready.</p>
-          <h3>Questions or problems</h3>
-          <p>Write to <a href="mailto:owncount.app@gmail.com?subject=OwnCount">owncount.app@gmail.com</a>.</p>
-        </div>
-      </div>
+      <ol class="get-steps">
+        <li><b>Open the downloaded file.</b> The first time, Android asks to allow installs from your browser: tap Settings, turn on Allow from this source, and go back.</li>
+        <li><b>Tap Install, then Open.</b></li>
+        <li><b>Set up your shop.</b> Follow <a href="guides/getting-started.html#first-run">Getting started</a>. It takes about five minutes.</li>
+      </ol>
     </div>
   </section>
 </main>
 
 <!-- site:footer -->
-<footer class="site-foot"><div class="wrap">
-  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
-  <nav aria-label="Footer"><a href="guides/index.html">Guides</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
-</div></footer>
+<footer class="site-foot"><div class="wrap foot-grid">
+  <div class="foot-brand"><a class="brand" href="index.html"><img src="img/logo-64.png" alt="" width="28" height="28"><span>OwnCount</span></a><p>Daily sales, expenses and profit for shops with several locations. Your numbers stay on your device and in your own Google Drive.</p></div>
+  <nav aria-label="Product"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#get">Download</a><a href="https://github.com/CS-Ponkoj/owncount/releases">All releases</a></nav>
+  <nav aria-label="Help"><h2>Help</h2><a href="guides/user-guide.html">User guide</a><a href="guides/index.html">Quick start</a><a href="faq.html">FAQ</a><a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></nav>
+  <nav aria-label="Legal"><h2>Legal</h2><a href="privacy.html">Privacy policy</a></nav>
+</div><div class="wrap foot-bottom"><p>© 2026 OwnCount. Made by <a href="https://ponkoj.com">Ponkoj Shill</a>.</p></div></footer>
 <!-- /site:footer -->
 </body>
 </html>
