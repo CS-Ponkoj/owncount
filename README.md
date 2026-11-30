@@ -15,6 +15,7 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 | `index.html` | Home: hero with the app on PC and phone, key facts, features (each links to its user guide section), where data is kept, help, download |
 | `guides/index.html`, `guides/*.html` | Quick start: seven short guides (the list and order are in `tools/layout.py`) |
 | `guides/user-guide.html` | **User guide** (main menu), laid out like the Feature Guide PDF: cover, contents sidebar, numbered sections, Print or save as PDF. **Made by `tools/build-user-guide.py`** from the app's Feature Guide source. Don't edit by hand |
+| `whats-new.html` | What's new per release, **made by `tools/build-whats-new.py`** from the app's `docs/records/changelog.md` (`--upto <version>`: the public release on main, the version under QA on its release branch). Don't edit by hand |
 | `faq.html` | Questions and answers |
 | `privacy.html` | Privacy policy (linked from Google's consent screen) |
 | `404.html` | Page not found |
@@ -23,6 +24,7 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 
 1. Edit the page's own content. Shared parts sit between comments like `<!-- site:header -->` and `<!-- /site:header -->`. Don't edit inside those.
 2. `python tools/layout.py` writes the shared parts (head links, header, footer, guide list, previous/next links) into every page. Run it after adding or renaming a guide in `tools/layout.py`.
+   It also writes link-preview tags and a canonical link on every page (from each page's own title and description), `sitemap.xml` and `robots.txt`. Search engines read robots.txt only at the domain root, so submit the sitemap in Google Search Console.
 3. `python tools/check.py` checks every link, image and `#anchor`, and that nothing loads from another server. The privacy policy promises no tracking, so fonts are served from this site.
 4. `python tools/make-assets.py ../shopledger` copies the fonts, logo and screenshots from the app repo. Screenshots come from `docs/design/screens` (the sample shop "Demo Phones" with made-up numbers). Never put a real shop's names or numbers on the site.
 

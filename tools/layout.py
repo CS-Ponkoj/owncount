@@ -19,8 +19,23 @@ GUIDES = [
     ("guides/backup-devices.html", "Backup and a second device", "Google Drive backup, your phone and PC together, and a new phone."),
     ("guides/settings.html", "Settings and old records", "Locations, employees, appearance, importing past months, updating the app."),
 ]
-PAGES = ["index.html", "guides/index.html", USER_GUIDE, "faq.html", "privacy.html", "404.html"] + [g[0] for g in GUIDES]
+PAGES = ["index.html", "guides/index.html", USER_GUIDE, "whats-new.html", "faq.html", "privacy.html", "404.html"] + [g[0] for g in GUIDES]
 CUR = ' aria-current="page"'
+BASE = "https://cs-ponkoj.github.io/owncount/"   # GitHub Pages address; canonical links, link previews, sitemap
+TEXT = {}   # page -> its current HTML, so head() can read the page's own title and description
+
+
+def url_of(page):
+    return BASE + ("" if page == "index.html" else page[:-len("index.html")] if page.endswith("/index.html") else page)
+
+
+def meta_of(page):
+    t = TEXT[page]
+    title = re.search(r"<title>(.*?)</title>", t, re.S).group(1).strip()
+    d = re.search(r'<meta name="description" content="(.*?)">', t, re.S)
+    if not d:
+        raise SystemExit(f"{page}: needs a <meta name=\"description\">")
+    return title, d.group(1).strip()
 
 ICON_MENU = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
 
@@ -31,7 +46,21 @@ def rel(frm, to):
 
 def head(page):
     r = lambda p: rel(page, p)
-    return (f'<link rel="stylesheet" href="{r("style.css")}">\n'
+    title, desc = meta_of(page)
+    if page == "404.html":   # not a real page: no canonical address, kept out of search results
+        seo = '<meta name="robots" content="noindex">\n'
+    else:
+        seo = (f'<link rel="canonical" href="{url_of(page)}">\n'
+               f'<meta property="og:type" content="website">\n'
+               f'<meta property="og:site_name" content="OwnCount">\n'
+               f'<meta property="og:title" content="{title}">\n'
+               f'<meta property="og:description" content="{desc}">\n'
+               f'<meta property="og:url" content="{url_of(page)}">\n'
+               f'<meta property="og:image" content="{BASE}img/logo-512.png">\n'
+               f'<meta property="og:image:alt" content="The OwnCount logo">\n'
+               f'<meta name="twitter:card" content="summary">\n')
+    return (seo +
+            f'<link rel="stylesheet" href="{r("style.css")}">\n'
             f'<link rel="icon" type="image/png" sizes="32x32" href="{r("img/favicon-32.png")}">\n'
             f'<link rel="apple-touch-icon" href="{r("img/apple-touch-icon.png")}">\n'
             '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">\n'
@@ -68,7 +97,7 @@ def footer(page):
             f'  <div class="foot-brand"><a class="brand" href="{r("index.html")}"><img src="{r("img/logo-64.png")}" alt="" width="28" height="28"><span>OwnCount</span></a>'
             '<p>Daily sales, expenses and profit for shops with several locations. Your numbers stay on your device and in your own Google Drive.</p></div>\n'
             f'  <nav aria-label="Product"><h2>Product</h2><a href="{r("index.html#features")}">Features</a><a href="{r("index.html#get")}">Download</a>'
-            '<a href="https://github.com/CS-Ponkoj/owncount/releases">All releases</a></nav>\n'
+            f'<a href="{r("whats-new.html")}">What\'s new</a><a href="https://github.com/CS-Ponkoj/owncount/releases">All releases</a></nav>\n'
             f'  <nav aria-label="Help"><h2>Help</h2><a href="{r(USER_GUIDE)}">User guide</a><a href="{r("guides/index.html")}">Quick start</a>'
             f'<a href="{r("faq.html")}">FAQ</a><a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></nav>\n'
             f'  <nav aria-label="Legal"><h2>Legal</h2><a href="{r("privacy.html")}">Privacy policy</a></nav>\n'
@@ -112,8 +141,18 @@ PARTS = {"head": head, "header": header, "footer": footer, "guides-nav": guides_
 for page in PAGES:
     path = os.path.join(SITE, page)
     text = open(path, encoding="utf-8").read()
+    TEXT[page] = text
     for name, fn in PARTS.items():
         pat = re.compile(r"(<!-- site:%s -->).*?(<!-- /site:%s -->)" % (name, name), re.S)
         text = pat.sub(lambda m: m.group(1) + "\n" + fn(page) + "\n" + m.group(2), text)
     open(path, "w", encoding="utf-8", newline="\n").write(text)
     print("ok", page)
+
+# Sitemap and robots.txt. Note: search engines read robots.txt only at the domain root
+# (cs-ponkoj.github.io/robots.txt), so for this project site the sitemap matters when submitted in Search Console.
+urls = "".join(f"  <url><loc>{url_of(p)}</loc></url>\n" for p in PAGES if p != "404.html")
+open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8", newline="\n").write(
+    f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+print("ok sitemap.xml, robots.txt")

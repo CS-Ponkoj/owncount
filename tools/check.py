@@ -27,6 +27,8 @@ class Page(HTMLParser):
             self.base = a.get("href")
         if tag == "a" and a.get("href"):
             self.refs.append(a["href"])
+        if tag == "link" and a.get("rel") == "canonical":   # names the page's address; loads nothing
+            return
         for key in ("src",) if tag in ("img", "script") else ("href",) if tag == "link" else ():
             if a.get(key):
                 self.loads.append(a[key])
