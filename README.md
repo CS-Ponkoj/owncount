@@ -6,7 +6,14 @@ Plain HTML and CSS with no build step, so GitHub serves the files as they are. T
 
 This repo's **Releases** are what the app's *Update app* button reads. Website changes never touch releases or tags.
 
-**The live site (main) always matches the public release.** Changes for the next version wait on a branch named after the version and the build under QA, e.g. `release-0.3.0-build180` (renamed or re-made when QA moves to a newer build). On release day that branch is merged into main. Owner's rule, Nov 30, 2026.
+## Release rule (owner's standing instruction, Nov 30, 2026)
+
+1. **The live site (main) always describes exactly the current public release**, never a private build: version numbers, download link, user guide, Getting started, FAQ, home page, What's new.
+2. **The next version waits on a branch** named after the version and the build under QA: `release-<version>-build<N>` (e.g. `release-0.3.0-build180`). When QA moves to a newer build, make the branch for that build from its commit. Keep it **ready to merge straight into main**: every page updated, no "coming soon" wording, and built on top of the current main (when main changes, merge main into the branch; never force-push).
+3. **On release day** `node tools/release.mjs public <build> --yes` (in the app repo) checks that the branch exists and merges it into main through the GitHub API. If that merge fails, or the build session says a release happened, publish it by hand right away (merge the branch into main, push) and confirm.
+4. **After every release, check the live site against the released version** (version numbers, download link and size, What's new, screenshots, user guide version) and fix any gap the same day.
+
+Regenerating for a version: `python tools/build-user-guide.py <app checkout at that build>` (no `--upcoming` on a release branch), `python tools/build-whats-new.py <app checkout> --upto <version>`, `python tools/make-assets.py <app checkout>`, then `tools/layout.py` and `tools/check.py`.
 
 ## Pages
 
