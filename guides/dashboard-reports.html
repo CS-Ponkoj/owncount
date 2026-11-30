@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard and reports in OwnCount</title>
+<meta name="description" content="Read your profit by day, month, year and location on the dashboard, use the classic sheet and location reports, and export to Excel.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html">Getting started</a></li><li><a href="daily-close.html">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html" aria-current="page">Dashboard and reports</a></li><li><a href="activity.html">Fix or undo an entry</a></li><li><a href="backup-devices.html">Backup and a second device</a></li><li><a href="settings.html">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Dashboard and reports</h1>
+    <p>Everything here is worked out from what you entered. You never type numbers on these screens.</p>
+  </header>
+
+  <h2 id="dashboard">The dashboard</h2>
+  <div class="shot-row">
+    <figure><div class="phone"><img src="../img/app-home.png" alt="Dashboard for this month and all locations" width="412" height="915" loading="lazy"></div><figcaption><b>This month</b>All locations together.</figcaption></figure>
+    <figure><div class="phone"><img src="../img/app-home-location.png" alt="Dashboard filtered to one location, in its colour" width="412" height="915" loading="lazy"></div><figcaption><b>One location</b>Shown in that location's colour.</figcaption></figure>
+    <figure><div class="phone"><img src="../img/app-home-dates.png" alt="Calendar for picking a date range on the dashboard" width="412" height="915" loading="lazy"></div><figcaption><b>Dates</b>Any range you pick.</figcaption></figure>
+  </div>
+  <h3>Pick what you're looking at</h3>
+  <ul>
+    <li><b>Location chips</b> at the top: <span class="ui">All locations</span>, or one location. Every number on the screen follows. Shared costs are split across locations, and the profit card says so.</li>
+    <li><b>Period</b>: <span class="ui">Day</span>, <span class="ui">Month</span>, <span class="ui">Year</span> or <span class="ui">Dates</span>. Use <span class="ui">‹</span> and <span class="ui">›</span> to go back and forward. <span class="ui">Dates</span> opens a calendar with Last 7 days, Last 30 days, Last month and Last 12 months, or tap two days.</li>
+  </ul>
+  <h3>What the cards show</h3>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Card</th><th>Shows</th></tr></thead>
+    <tbody>
+      <tr><td><b>Profit</b></td><td>Sales minus expenses for the period, the margin, and the change from the period before. The line shows profit adding up through the period.</td></tr>
+      <tr><td><b>Sales</b> and <b>Costs</b></td><td>The totals, with the change from the period before.</td></tr>
+      <tr><td><b>Today's closing</b></td><td>Which locations are closed today, with a button to close the next one, and any missed days with <span class="ui">Fill in</span>.</td></tr>
+      <tr><td><b>How customers paid</b></td><td>The split between Card, Cash, Zelle and Unassigned.</td></tr>
+      <tr><td><b>Sales by location</b></td><td>A bar for each location. <span class="ui">Compare</span> opens Reports.</td></tr>
+      <tr><td><b>Top costs</b></td><td>The five biggest expense categories.</td></tr>
+      <tr><td><b>Suppliers owed</b></td><td>The total you owe, and each supplier's balance.</td></tr>
+      <tr><td><b>Sales and profit by month</b></td><td>A chart of the year, month by month.</td></tr>
+    </tbody>
+  </table></div>
+  <p>The comparison is with the same length of time just before: a day with the day before, a month with the month before, and this year so far with the same days last year.</p>
+
+  <h2 id="reports">Reports</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-reports.png" alt="Classic sheet report by quarter" width="412" height="915" loading="lazy"></div></figure>
+  <h3>Classic sheet</h3>
+  <p>The same rows a shop keeps in Excel, filled in for you:</p>
+  <ul>
+    <li><b>Money in</b>: Card, Cash, Zelle and Unassigned.</li>
+    <li><b>Money out</b>: one row for each expense category you used.</li>
+    <li><b>Result</b>: Sales, Cost and Profit.</li>
+    <li><b>By location</b>: each location's sales.</li>
+  </ul>
+  <p>Switch the columns between <span class="ui">Monthly</span>, <span class="ui">Quarterly</span> and <span class="ui">Yearly</span>. Once you have numbers in more than one year, <span class="ui">‹ year ›</span> switches between years. On a phone, scroll sideways; the row names stay in place.</p>
+  <h3>Locations</h3>
+  <p>With <span class="ui">All locations</span>, one card for each location with its sales, costs (including its part of the shared costs), profit and margin. Pick one location in the chips to see its own classic sheet, month by month.</p>
+  <figure class="wide"><div class="pc"><div class="pc-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/pc-app-reports.png" alt="Reports on a PC: the classic sheet across the full width" width="1280" height="860" loading="lazy"></div><figcaption>On a PC the classic sheet uses the full width.</figcaption></figure>
+
+  <h2 id="excel">Excel and Google Sheets</h2>
+  <p><span class="ui">Export Excel</span> in Reports saves an Excel workbook of all your numbers, plus a backup file. On Windows they go to <code>Documents\OwnCount</code>; on Android, to the folder you chose in Settings.</p>
+  <p>With Google Drive turned on, a Google Sheet with the same tabs is kept up to date in the OwnCount folder of your Drive. Share it with your accountant or print it. See <a href="backup-devices.html#files">Your files</a>.</p>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="prev" href="expenses-suppliers.html"><small>Previous</small>Expenses and suppliers</a><a class="next" href="activity.html"><small>Next</small>Fix or undo an entry</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>

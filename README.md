@@ -1,0 +1,28 @@
+# OwnCount website
+
+The public site for OwnCount: https://cs-ponkoj.github.io/owncount/ (GitHub Pages, branch `main`, folder `/`).
+
+Plain HTML and CSS with no build step, so GitHub serves the files as they are. The Google sign-in consent screen links to `index.html` (home page) and `privacy.html`, so keep both at these addresses.
+
+This repo's **Releases** are what the app's *Update app* button reads. Website changes never touch releases or tags.
+
+## Pages
+
+| File | What it is |
+|---|---|
+| `index.html` | Home: what OwnCount is, screenshots, where data is kept, how to get it |
+| `guides/*.html` | User guides (the list and order are in `tools/layout.py`) |
+| `faq.html` | Questions and answers |
+| `privacy.html` | Privacy policy (linked from Google's consent screen) |
+| `404.html` | Page not found |
+
+## Editing
+
+1. Edit the page's own content. Shared parts sit between comments like `<!-- site:header -->` and `<!-- /site:header -->`. Don't edit inside those.
+2. `python tools/layout.py` writes the shared parts (head links, header, footer, guide list, previous/next links) into every page. Run it after adding or renaming a guide in `tools/layout.py`.
+3. `python tools/check.py` checks every link, image and `#anchor`, and that nothing loads from another server. The privacy policy promises no tracking, so fonts are served from this site.
+4. `python tools/make-assets.py ../shopledger` copies the fonts, logo and screenshots from the app repo. Screenshots come from `docs/design/screens` (the sample shop "Demo Phones" with made-up numbers). Never put a real shop's names or numbers on the site.
+
+Preview locally from a folder that holds this repo as `owncount/` (so paths match GitHub Pages), e.g. `python -m http.server`, then open `http://127.0.0.1:8000/owncount/`.
+
+The guides follow the app's Feature Guide (`docs/design/tools/build_feature_guide.py` in the app repo). When a screen or button name changes in the app, update both.

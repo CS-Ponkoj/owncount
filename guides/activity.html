@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix or undo an entry in OwnCount</title>
+<meta name="description" content="Use the Activity timeline to change or delete sales entries, expenses and supplier records, and bring back something deleted by mistake.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html">Getting started</a></li><li><a href="daily-close.html">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html">Dashboard and reports</a></li><li><a href="activity.html" aria-current="page">Fix or undo an entry</a></li><li><a href="backup-devices.html">Backup and a second device</a></li><li><a href="settings.html">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Fix or undo an entry</h1>
+    <p>Activity lists everything entered, newest first. It's where you go to change or delete something, and to bring it back if you deleted it by mistake.</p>
+  </header>
+
+  <h2 id="timeline">The Activity screen</h2>
+  <div class="shot-row">
+    <figure><div class="phone"><img src="../img/app-activity.png" alt="Activity with the closed-days strip and the timeline" width="412" height="915" loading="lazy"></div><figcaption><b>Activity</b>Closed days and the timeline.</figcaption></figure>
+    <figure><div class="phone"><img src="../img/app-activity-actions.png" alt="An expense tapped in Activity, with change and delete actions" width="412" height="915" loading="lazy"></div><figcaption><b>Tap an item</b>Change or delete it.</figcaption></figure>
+    <figure><div class="phone"><img src="../img/app-activity-deleted.png" alt="A deleted item, greyed out with an Undo button" width="412" height="915" loading="lazy"></div><figcaption><b>Deleted</b>Undo for 48 hours.</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Closed days</b>: one row for each location, one square for each of the last 14 days. Green is closed, amber is open, a dashed square is missing, grey is no sales or closed.</li>
+    <li><b>Timeline</b>: sales entries, closed days, expenses and supplier payments, grouped by day. Money in is green with a +, money out is red with a −.</li>
+  </ul>
+
+  <h2 id="change">Change something</h2>
+  <p>Tap the item. What you can do depends on what it is:</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Item</th><th>How to change it</th></tr></thead>
+    <tbody>
+      <tr><td><b>Expense</b></td><td><span class="ui">Change this expense</span>, edit it, save. OwnCount asks you to confirm.</td></tr>
+      <tr><td><b>Sales entry</b></td><td><span class="ui">Change it in Daily close</span> opens that day, where you can update the day's total or remove the entry with ×.</td></tr>
+      <tr><td><b>Closed day</b></td><td>Open it in Daily close, tap <span class="ui">Reopen day</span>, then add sales or update the total.</td></tr>
+      <tr><td><b>Supplier payment</b></td><td>Delete it and enter it again.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="delete">Delete, and bring it back</h2>
+  <ol class="steps">
+    <li>Tap the item, then <span class="ui">Delete</span>. OwnCount asks twice, so a slip of the finger doesn't remove anything.</li>
+    <li>The item stays in the timeline, greyed out and crossed through, with <span class="ui">Undo</span> and the time it can be undone until.</li>
+    <li>Tap <span class="ui">Undo</span> within 48 hours to bring it back. After that it's gone for good.</li>
+  </ol>
+  <div class="note warn"><p>A deleted sales entry can't come back once that day's total was updated after it, because it would then be counted twice. OwnCount tells you when this is the case.</p></div>
+  <p>Right after any save or delete, the message at the bottom of the screen also has an <span class="ui">Undo</span> button for 8 seconds.</p>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="prev" href="dashboard-reports.html"><small>Previous</small>Dashboard and reports</a><a class="next" href="backup-devices.html"><small>Next</small>Backup and a second device</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>

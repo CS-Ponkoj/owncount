@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started with OwnCount</title>
+<meta name="description" content="Install OwnCount on Android or Windows, create your shop and locations, and choose where your data is kept.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html" aria-current="page">Getting started</a></li><li><a href="daily-close.html">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html">Dashboard and reports</a></li><li><a href="activity.html">Fix or undo an entry</a></li><li><a href="backup-devices.html">Backup and a second device</a></li><li><a href="settings.html">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Getting started</h1>
+    <p>Install the app, set up your shop and its locations, and decide where your numbers are kept. It takes about five minutes.</p>
+  </header>
+
+  <h2 id="install">Install the app</h2>
+  <p>OwnCount is in a private test, so it doesn't come from the app stores yet. You get a link to the app by email.</p>
+  <h3>On an Android phone</h3>
+  <ol class="steps">
+    <li>Open the link on the phone and download the OwnCount file (it ends in <code>.apk</code>).</li>
+    <li>Tap the downloaded file. The first time, Android asks to allow installing apps from this source: tap <span class="ui">Settings</span>, turn on <span class="ui">Allow from this source</span>, go back and tap <span class="ui">Install</span>.</li>
+    <li>Open OwnCount from your app list.</li>
+  </ol>
+  <h3>On a Windows PC</h3>
+  <ol class="steps">
+    <li>Download the OwnCount installer (it ends in <code>.exe</code>) and run it.</li>
+    <li>Windows may show <span class="ui">Windows protected your PC</span>, because the test version isn't signed yet. Click <span class="ui">More info</span>, then <span class="ui">Run anyway</span>.</li>
+    <li>OwnCount opens when the install is done, and stays in the Start menu.</li>
+  </ol>
+
+  <h2 id="first-run">The first screen</h2>
+  <p>OwnCount asks whether this is a new shop or one you already use on another device.</p>
+  <ul>
+    <li><span class="ui">Start a new shop</span>: the first time you use OwnCount anywhere.</li>
+    <li><span class="ui">I already use OwnCount</span>: the shop is already on your other phone or PC (through Google Drive), or you have a backup file. See <a href="backup-devices.html#second-device">Add a second device</a>.</li>
+  </ul>
+
+  <h2 id="new-shop">Create your shop</h2>
+  <ol class="steps">
+    <li><b>Shop name.</b> The name of your business. It appears on the Google Sheet and Excel copies.</li>
+    <li><b>Locations.</b> Type the first location's name, then tap <span class="ui">Add location</span> for each other store, kiosk or counter. Each gets its own colour, used everywhere in the app.</li>
+    <li><b>Where should your data be kept?</b> Pick one of the two choices below.</li>
+    <li>Tap <span class="ui">Create shop</span>.</li>
+  </ol>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Choice</th><th>What it means</th></tr></thead>
+    <tbody>
+      <tr><td><b>This device + your Google Drive</b> (recommended)</td><td>Everything is saved on this device and backed up to your own Google Drive. You can use the shop on your phone and your PC, and get it back on a new phone. You sign in to Google next.</td></tr>
+      <tr><td><b>This device only</b></td><td>No account needed. If the device is lost, broken or reset, the data is gone, so the app asks you to tick <span class="ui">I understand</span>. You can switch to Google Drive later in Settings.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note"><p><b>Your data never goes to OwnCount.</b> Google Drive here means your own Drive, in your own Google account. OwnCount can only see the files it created there.</p></div>
+  <p>Card, Cash and Zelle are set up as payment methods, and common phone shop expense categories (Rent, Parts / LCD, Wages, Accessories and more) are ready to use. You can change all of them in <a href="settings.html">Settings</a>.</p>
+
+  <h2 id="around">Finding your way around</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-home.png" alt="Home screen with the tab bar at the bottom" width="412" height="915" loading="lazy"></div></figure>
+  <p>On a phone, the tab bar at the bottom has five buttons:</p>
+  <ul>
+    <li><span class="ui">Home</span>: the dashboard with your profit and today's closing.</li>
+    <li><span class="ui">Activity</span>: every entry and expense, newest first. Tap one to change it.</li>
+    <li><span class="ui">+</span>: a new daily close, expense or supplier payment.</li>
+    <li><span class="ui">Reports</span>: the classic sheet and profit per location.</li>
+    <li><span class="ui">More</span>: suppliers and settings.</li>
+  </ul>
+  <p>On a PC the same screens are in a sidebar on the left, with <span class="ui">Daily close</span> and <span class="ui">Suppliers</span> as their own items. Press <kbd>C</kbd> to close the day and <kbd>N</kbd> for a new expense.</p>
+  <p>The pill at the top right shows where your data is (<span class="ui">On this device</span>, or the sync state with Google Drive). Tap it to see what's saved and when it last synced.</p>
+
+  <h2 id="next">What to do next</h2>
+  <ul>
+    <li>Close today for each location: <a href="daily-close.html">Close the day</a>.</li>
+    <li>Add this month's rent and wages: <a href="expenses-suppliers.html">Expenses and suppliers</a>.</li>
+    <li>Coming from a spreadsheet? Past months can be brought in: <a href="settings.html#import">Import old records</a>.</li>
+  </ul>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="next" href="daily-close.html"><small>Next</small>Close the day</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>

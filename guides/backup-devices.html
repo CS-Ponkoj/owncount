@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup and a second device in OwnCount</title>
+<meta name="description" content="Turn on Google Drive backup, use OwnCount on your phone and PC, set up a new phone, restore a backup file and move to another Google account.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html">Getting started</a></li><li><a href="daily-close.html">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html">Dashboard and reports</a></li><li><a href="activity.html">Fix or undo an entry</a></li><li><a href="backup-devices.html" aria-current="page">Backup and a second device</a></li><li><a href="settings.html">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Backup and a second device</h1>
+    <p>Your numbers live on your device. Turn on Google Drive backup and they're also kept in your own Google Drive, so a lost phone costs you nothing and your PC shows the same numbers.</p>
+  </header>
+
+  <h2 id="drive">Turn on Google Drive backup</h2>
+  <p>If you picked <span class="ui">This device only</span> when you set up the shop:</p>
+  <ol class="steps">
+    <li>Open Settings (the <span class="ui">More</span> tab on a phone).</li>
+    <li>Under <span class="ui">Storage &amp; backup</span>, tap <span class="ui">Turn on Google Drive backup</span>.</li>
+    <li>Sign in with the Google account you want to keep the shop in, and allow OwnCount to use its own files in your Drive.</li>
+  </ol>
+  <p>From then on, every change is saved to your Drive a few seconds later, whenever you're online. Without internet, OwnCount keeps working and catches up when you're back online.</p>
+  <p>The pill at the top right of every screen shows the state. Tap it to see what's waiting to sync, when it last synced and with which Google account.</p>
+
+  <h2 id="second-device">Add a second device</h2>
+  <p>For example, the PC in the back office, next to the phone at the counter. The shop must already be backed up to Google Drive on the first device.</p>
+  <ol class="steps">
+    <li>Install OwnCount on the second device (see <a href="getting-started.html#install">Install the app</a>).</li>
+    <li>On the first screen, tap <span class="ui">I already use OwnCount</span>.</li>
+    <li>Tap <span class="ui">Connect my Google Drive</span> and sign in with the <b>same Google account</b> as on your other device.</li>
+    <li>OwnCount finds your shop and downloads it. That's it.</li>
+  </ol>
+  <div class="note"><p><b>Use one Google account for the shop on every device.</b> Two devices signed in with different accounts don't see each other's changes. Use OwnCount on one device at a time; changes made on each are shared through your Drive.</p></div>
+  <div class="note warn"><p><b>Keep every device on the same version.</b> When a new version adds something that syncs, a device with an older version stops syncing and says: <i>Another device has a newer OwnCount. Update this app (Settings, Update app) to keep syncing.</i> Nothing is lost: update that device and it catches up.</p></div>
+
+  <h2 id="new-phone">A new phone, or a phone that was reset</h2>
+  <p>With Google Drive backup on, it's the same as adding a second device: install OwnCount, tap <span class="ui">I already use OwnCount</span> and sign in with the same Google account. Everything comes back.</p>
+  <p>Without Google Drive, use your latest backup file: tap <span class="ui">I already use OwnCount</span>, then <span class="ui">Restore from a backup file</span>, and pick <code>OwnCount backup.owncount</code>.</p>
+
+  <h2 id="files">Your files</h2>
+  <p>Only the data inside the app is the working copy. Everything else is a copy OwnCount keeps up to date for you, so deleting a copy never loses anything: it's made again at the next save or sync.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Where</th><th>What's there</th><th>Can you open it?</th></tr></thead>
+    <tbody>
+      <tr><td><b>Inside the app</b></td><td>Everything you enter.</td><td>Only OwnCount.</td></tr>
+      <tr><td><b>Google Drive, hidden app folder</b></td><td>The sync data that keeps your devices the same, and a protected spare copy of your sheet.</td><td>No. It doesn't appear in your Drive's file list, and only OwnCount can read it.</td></tr>
+      <tr><td><b>Google Drive, a folder called OwnCount</b></td><td>A Google Sheet of all your numbers (tabs Daily close, Expenses, Monthly summary, Locations) and <code>OwnCount backup.owncount</code>.</td><td>Yes. Both are locked so they can't be changed by mistake; OwnCount unlocks, updates and locks them again.</td></tr>
+      <tr><td><b>A folder on the device</b></td><td>An Excel copy and the backup file, written after every save. On Windows: <code>Documents\OwnCount</code>. On Android: a folder you choose in Settings, Storage &amp; backup, <span class="ui">Choose folder</span>.</td><td>Yes.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Renaming or moving the OwnCount folder in Drive is fine; OwnCount still finds it. Edits you make in the Google Sheet aren't saved in OwnCount and are replaced at the next update. To keep your own version, use <span class="ui">File, Make a copy</span> in Google Sheets.</p>
+  <p>Settings, Storage &amp; backup, <span class="ui">Where your data is</span> lists the same places in the app.</p>
+
+  <h2 id="move-account">Move the shop to another Google account</h2>
+  <ol class="steps">
+    <li>Get the backup file: from <code>Documents\OwnCount</code> on the PC, your Android folder, or download <code>OwnCount backup.owncount</code> from the OwnCount folder in the old Drive.</li>
+    <li>On the device, start OwnCount fresh (Settings, Shop settings, <span class="ui">Remove shop from this device</span>; your Drive copy stays), then <span class="ui">I already use OwnCount</span>, <span class="ui">Restore from a backup file</span>.</li>
+    <li>In Settings, Storage &amp; backup, tap <span class="ui">Turn on Google Drive backup</span> and sign in with the new account.</li>
+    <li>On your other devices, connect to the new account too.</li>
+  </ol>
+  <p>If you sign in with an account that already holds a different shop, OwnCount never mixes the two. It pauses syncing and lets you choose: use the shop from Drive, keep this one on this device, use another Google account, or replace the shop in Drive (after asking, and the old files go to the Drive trash).</p>
+
+  <h2 id="remove">Remove OwnCount's data</h2>
+  <ul>
+    <li>From a device: Settings, Shop settings, <span class="ui">Remove shop from this device</span>, or uninstall the app. Your Google Drive copy stays.</li>
+    <li>From Google Drive: delete the OwnCount folder. For the hidden app folder, open <a href="https://drive.google.com">drive.google.com</a>, Settings, Manage apps, OwnCount, <span class="ui">Delete hidden app data</span>.</li>
+  </ul>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="prev" href="activity.html"><small>Previous</small>Fix or undo an entry</a><a class="next" href="settings.html"><small>Next</small>Settings and old records</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>

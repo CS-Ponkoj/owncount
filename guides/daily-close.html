@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Close the day in OwnCount</title>
+<meta name="description" content="Enter each location's card, cash and Zelle sales and repairs, save during the day, close the day, and fill in missed days or several days at once.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html">Getting started</a></li><li><a href="daily-close.html" aria-current="page">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html">Dashboard and reports</a></li><li><a href="activity.html">Fix or undo an entry</a></li><li><a href="backup-devices.html">Backup and a second device</a></li><li><a href="settings.html">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Close the day</h1>
+    <p>Daily close records the money that came in at one location: the total for each payment method, and the number of repairs. Do it once at night, or several times through the day.</p>
+  </header>
+
+  <h2 id="open">Open daily close</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-close.png" alt="Daily close for Mall South, with the saved total and the choice to add new sales or update the full-day total" width="412" height="915" loading="lazy"></div></figure>
+  <p>Any of these opens it on today and on the first location that isn't closed yet:</p>
+  <ul>
+    <li>the button on the <span class="ui">Today's closing</span> card on Home (for example <span class="ui">Close Mall South</span>);</li>
+    <li><span class="ui">+</span>, then <span class="ui">Daily close</span>;</li>
+    <li>on a PC, <span class="ui">Daily close</span> in the sidebar, or the <kbd>C</kbd> key.</li>
+  </ul>
+  <p>The chips at the top show every location with its state. Tap one to switch to it.</p>
+
+  <h2 id="enter">Enter the amounts</h2>
+  <ol class="steps">
+    <li>Tap <span class="ui">Card</span> and type the card total on the keypad. Amounts show with commas as you type ($1,240).</li>
+    <li>Tap <span class="ui">Next</span> (or press <kbd>Enter</kbd> on a PC) to move on to Cash, then Zelle, then Repairs.</li>
+    <li>Type the number of repairs, or use <span class="ui">−</span> and <span class="ui">+</span>. Left empty, it saves as 0.</li>
+  </ol>
+  <p><span class="ui">Total sales</span> at the top adds up the payment methods by itself. If you only know the day's total, tap it and type the total yourself. If it's more than the methods add up to, the rest is saved as <span class="ui">Unassigned</span>. If the methods add up to more than the total you typed, OwnCount won't save until you fix one of them.</p>
+
+  <h2 id="save">Save, or save and close</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Button</th><th>Use it when</th><th>What happens</th></tr></thead>
+    <tbody>
+      <tr><td><b>Save &amp; close day</b></td><td>The location is done for the day.</td><td>Saves, marks the day closed and moves you to the next location that isn't closed.</td></tr>
+      <tr><td><b>Save, keep open</b></td><td>More sales will come in later today.</td><td>Saves the entry. The day stays open.</td></tr>
+      <tr><td><b>Close day</b></td><td>The day has entries and there's nothing more to add.</td><td>Closes the day without adding anything.</td></tr>
+    </tbody>
+  </table></div>
+  <p>After saving, a message at the bottom offers <span class="ui">Undo</span> for 8 seconds. It waits while your finger is on it.</p>
+  <p>If a total looks far higher than that location's usual day, OwnCount asks before saving, for example: <i>That's about 5× the usual Thursday ($2,240). Check for an extra digit before saving.</i> Tap <span class="ui">Save anyway</span> if the number is right.</p>
+
+  <h2 id="more">Entering more than once a day</h2>
+  <p>When a location already has numbers today, OwnCount shows what's saved and asks how you want to add to it. This is what keeps money from being counted twice.</p>
+  <ul>
+    <li><span class="ui">Add new sales only</span>: type only the sales since your last entry. They're added to what's already saved. Good for shift changes.</li>
+    <li><span class="ui">Update the full-day total</span>: type the whole day's numbers. They replace what's saved, and OwnCount shows the old and new numbers side by side before you confirm with <span class="ui">Yes, replace totals</span>. Good for fixing a mistake, or for typing the register's end-of-day report.</li>
+  </ul>
+  <p>To take out one wrong entry, tap the <span class="ui">×</span> next to it. You can undo that too.</p>
+
+  <h2 id="handoff">Moving through the locations</h2>
+  <p>After each close, OwnCount says which location it closed and opens the next one, for example <i>Mall North closed, $2,380. Now closing Mall South (2 of 4)</i>. When every location is done, you see the day's total and a button back to Home.</p>
+  <p>A closed day is read-only. To change it, open it and tap <span class="ui">Reopen day</span>.</p>
+
+  <h2 id="no-sales">Days with no sales, or when a location was closed</h2>
+  <p>Under the form, <span class="ui">No sales</span> marks a day when nothing was sold, and <span class="ui">Shop closed</span> marks a holiday or a day the location didn't open. These days aren't shown as missing. Changed your mind? Tap <span class="ui">Enter sales instead</span>.</p>
+
+  <h2 id="past">A day you missed</h2>
+  <p>Missed days show on Home as one line, for example <i>1 missing day</i>, with <span class="ui">Fill in</span>. It opens daily close on that day and location.</p>
+  <p>To go to any other day, use the <span class="ui">‹</span> and <span class="ui">›</span> arrows beside the date, or tap the date to open the calendar. In the calendar, a green dot means closed, amber means open, and a dashed ring means missing. Future days can't be picked.</p>
+  <p>While you're on another day, a banner says so, with a link back to today.</p>
+
+  <h2 id="range">One total for several days</h2>
+  <p>If you only have a combined total, for example for a week or for a kiosk you checked after a few days:</p>
+  <ol class="steps">
+    <li>Tap the date, then <span class="ui">Date range</span>.</li>
+    <li>Tap the first day, then the last day (or use <span class="ui">This week so far</span> or <span class="ui">Last week</span>).</li>
+    <li>Tap <span class="ui">Use these dates</span>, enter the total for those days and save.</li>
+  </ol>
+  <p>A range has to stay inside one month, so monthly reports stay exact, and it can't include days that already have their own numbers.</p>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="prev" href="getting-started.html"><small>Previous</small>Getting started</a><a class="next" href="expenses-suppliers.html"><small>Next</small>Expenses and suppliers</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>

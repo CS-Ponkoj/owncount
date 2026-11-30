@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings and old records in OwnCount</title>
+<meta name="description" content="Manage locations, employees, categories and payment methods, choose light or dark mode, import past months from a history file, and update the app.">
+<!-- site:head -->
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
+<script src="../site.js" defer></script>
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../img/logo-64.png" alt="" width="34" height="34"><span>OwnCount</span></a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy</a></nav>
+</div></header>
+<!-- /site:header -->
+
+<main id="main" class="wrap docs">
+<!-- site:guides-nav -->
+<nav class="docs-nav" aria-label="Guides"><details open><summary>All guides</summary><div>
+  <p class="label">Guides</p><ol><li><a href="getting-started.html">Getting started</a></li><li><a href="daily-close.html">Close the day</a></li><li><a href="expenses-suppliers.html">Expenses and suppliers</a></li><li><a href="dashboard-reports.html">Dashboard and reports</a></li><li><a href="activity.html">Fix or undo an entry</a></li><li><a href="backup-devices.html">Backup and a second device</a></li><li><a href="settings.html" aria-current="page">Settings and old records</a></li></ol>
+  <ol class="more"><li><a href="../faq.html">FAQ</a></li><li><a href="../privacy.html">Privacy policy</a></li></ol>
+</div></details></nav>
+<!-- /site:guides-nav -->
+<article class="doc">
+  <header>
+    <h1>Settings and old records</h1>
+    <p>Set OwnCount up the way your business works, bring in months from before you started, and keep the app up to date.</p>
+  </header>
+
+  <h2 id="business">Locations, categories and payment methods</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-settings.png" alt="Settings screen with Suppliers, Business and Storage and backup" width="412" height="915" loading="lazy"></div></figure>
+  <p>On a phone, Settings is the <span class="ui">More</span> tab. On a PC, it's <span class="ui">Settings</span> in the sidebar. Under <span class="ui">Business</span>:</p>
+  <ul>
+    <li><span class="ui">Locations</span>: add, rename or remove a location. A removed location's past numbers stay in your reports, and <span class="ui">Bring back</span> undoes a removal. Each new location gets its own colour.</li>
+    <li><span class="ui">Expense categories</span>: add your own, rename or remove them.</li>
+    <li><span class="ui">Payment methods</span>: Card, Cash and Zelle to start with. Add others your shop takes, or rename and remove them.</li>
+  </ul>
+
+  <h2 id="employees">Employees</h2>
+  <p>Employees are used to see the wages each person has been paid. <span class="ui">Emp 1</span> to <span class="ui">Emp 4</span> are there to start with; rename them to your staff's names.</p>
+  <ul>
+    <li><span class="ui">+ Add employee</span>: type a name.</li>
+    <li>Tap an employee to rename them. Their past wages get the new name too.</li>
+    <li><span class="ui">Remove employee</span>: they aren't offered for new wages any more. Past wages keep the name.</li>
+  </ul>
+  <p>Each employee shows the wages paid so far. To pay wages, add an expense with the Wages category: see <a href="expenses-suppliers.html#expense">Add an expense</a>.</p>
+
+  <h2 id="shop">Shop settings</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-shop-settings.png" alt="Shop settings with name, appearance and how shared costs are split" width="412" height="915" loading="lazy"></div></figure>
+  <ul>
+    <li><b>Shop name.</b></li>
+    <li><b>Appearance</b>: <span class="ui">Automatic</span> follows your phone's or PC's light or dark setting, or pick <span class="ui">Light</span> or <span class="ui">Dark</span>. This is saved on this device only.</li>
+    <li><b>Shared costs</b>: split across locations <span class="ui">By sales</span> (a busier location carries more) or <span class="ui">Equally</span>.</li>
+    <li>Currency, time zone and the date you started using OwnCount.</li>
+    <li><span class="ui">Remove shop from this device</span>: takes the shop off this phone or PC. Your Google Drive copy stays.</li>
+  </ul>
+
+  <h2 id="import">Import old records</h2>
+  <figure class="shot"><div class="phone"><img src="../img/app-import.png" alt="Import history screen with the Choose history file button" width="412" height="915" loading="lazy"></div></figure>
+  <p>Months from before you used OwnCount can be added from a <b>history file</b>, so reports and year-on-year comparisons cover your whole history. Everything you entered in OwnCount stays as it is.</p>
+  <div class="note"><p><b>Coming from a spreadsheet?</b> For now, we turn your Excel workbook into a history file for you. Email us at <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a>. An import you can do yourself in the app is planned.</p></div>
+  <ol class="steps">
+    <li>Settings, <span class="ui">Import history / data</span>, <span class="ui">Choose history file</span>.</li>
+    <li>Check the summary: the first and last month, sales, costs and how many entries.</li>
+    <li>Under <span class="ui">Locations from the Excel</span>, check each one is matched to the right location of yours. Tap a location to change it.</li>
+    <li>Tap <span class="ui">Import</span>.</li>
+  </ol>
+  <p>Nothing is ever added twice. Days you already have at a location are left out, and so are expenses you already have. If you choose a file that's already in, OwnCount says so and offers <span class="ui">Remove this history from the shop</span>, which takes out only what that file added.</p>
+
+  <h2 id="update">Update the app</h2>
+  <p>On Android, Settings, <span class="ui">Update app</span> checks for a new version. It doesn't check by itself.</p>
+  <ol class="steps">
+    <li>If there's a new version, you see what's new and the download size. Tap <span class="ui">Download and update</span>.</li>
+    <li>Android's own <span class="ui">Update</span> screen opens. The first time, Android may ask to allow OwnCount to install apps: tap <span class="ui">Settings</span>, turn on <span class="ui">Allow from this source</span>, go back and tap <span class="ui">Update</span>.</li>
+  </ol>
+  <p>Your shop's numbers stay as they are. The version you have is shown at the bottom of Settings.</p>
+  <p>Update all your devices together, so they keep syncing. See <a href="backup-devices.html#second-device">Keep every device on the same version</a>.</p>
+
+  <!-- site:pager -->
+<nav class="pager" aria-label="More guides"><a class="prev" href="backup-devices.html"><small>Previous</small>Backup and a second device</a></nav>
+<!-- /site:pager -->
+</article>
+</main>
+
+<!-- site:footer -->
+<footer class="site-foot"><div class="wrap">
+  <p>OwnCount, made by <a href="https://ponkoj.com">Ponkoj Shill</a>. Questions: <a href="mailto:owncount.app@gmail.com">owncount.app@gmail.com</a></p>
+  <nav aria-label="Footer"><a href="index.html">Guides</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy policy</a><a href="https://github.com/CS-Ponkoj/owncount/releases">Releases</a></nav>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>
