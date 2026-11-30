@@ -26,6 +26,7 @@ Regenerating for a version: `python tools/build-user-guide.py <app checkout at t
 | `faq.html` | Questions and answers |
 | `privacy.html` | Privacy policy (linked from Google's consent screen) |
 | `404.html` | Page not found |
+| `googled6f677256728a038.html` | Google Search Console ownership file (property owned by owncount.app@gmail.com). **Never remove or change it**, on main or a release branch, or the site loses its verification |
 
 ## Editing
 
