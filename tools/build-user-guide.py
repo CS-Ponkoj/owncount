@@ -1,8 +1,7 @@
 """Write guides/user-guide.html from the app's Feature Guide source, so the web page and the PDF say the same thing
 and look alike (cover, numbered sections, indigo sub-headings, screenshots three to a row, the same tables and notes).
 
-Run from the site folder:  python tools/build-user-guide.py [path to the shopledger checkout] [--upcoming]   (default ../shopledger)
-Add --upcoming while the guide describes a version that is not released yet; drop it on release day.
+Run from the site folder:  python tools/build-user-guide.py [path to the shopledger checkout]   (default ../shopledger)
 Then run tools/layout.py and tools/check.py.
 
 What it takes from docs/design/tools/build_feature_guide.py:
@@ -16,10 +15,7 @@ The screenshots it uses are copied into img/.
 import os, re, sys, shutil, html
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# --upcoming: the guide describes a version that isn't released yet; the cover says so
-UPCOMING = "--upcoming" in sys.argv
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
-APP = os.path.abspath(args[0] if args else os.path.join(SITE, "..", "shopledger"))
+APP = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(SITE, "..", "shopledger"))
 SRC = os.path.join(APP, "docs", "design", "tools", "build_feature_guide.py")
 SHOTS = os.path.join(APP, "docs", "design", "screens")
 OUT = os.path.join(SITE, "guides", "user-guide.html")
@@ -151,7 +147,7 @@ class _Story(list):
 
 ns = dict(h1=h1, h2=h2, h3=h3, tag=tag, para=para, bullets=bullets, P=P, E=E, Q=Q, shots=shots, wide=wide,
           table=table, msgs=msgs, note=note, story=_Story(), CondPageBreak=lambda *a, **k: None,
-          inch=72, WARN_SOFT="warn", ACC_SOFT="acc", BG2="acc", chr=chr)
+          inch=72, WARN_SOFT="warn", ACC_SOFT="acc", chr=chr)
 exec(compile(body_src, SRC, "exec"), ns)
 if state["open"]:
     out.append("</section>")
@@ -190,9 +186,6 @@ toc_html += ("</ol>" if sub_open else "") + "</li></ol>"
 for f in sorted(used_imgs):
     shutil.copyfile(os.path.join(SHOTS, f + ".png"), os.path.join(SITE, "img", f + ".png"))
 
-UPCOMING_NOTE = ("" if not UPCOMING else
-    f'\n      <div class="note warn"><p><b>This guide describes OwnCount {VERSION}, which is coming soon.</b> Until it is released, '
-    f'the download is the current version, and the parts marked <b>New in {VERSION}</b> are not in it yet.</p></div>')
 page = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -223,10 +216,10 @@ page = f"""<!doctype html>
         <p><b>User guide</b> (sections 1 to 9): every screen with pictures and step-by-step instructions: what each field, button and option does.</p>
         <p><b>Reference</b> (section 10): every message and warning, word for word.</p>
         <p>New to OwnCount? The <a href="index.html">quick start guides</a> are shorter.</p>
-      </div>{UPCOMING_NOTE}
+      </div>
       <div class="table-scroll"><table class="info"><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody>
         <tr><td>Product</td><td>OwnCount: daily sales, expenses and reports for shops with several locations</td></tr>
-        <tr><td>Version covered</td><td>OwnCount {VERSION} (beta) on Android{" (coming soon)" if UPCOMING else ""}. A Windows app is coming later</td></tr>
+        <tr><td>Version covered</td><td>OwnCount {VERSION} (beta) on Android</td></tr>
         <tr><td>Date</td><td>{DATE}</td></tr>
         <tr><td>Pictures</td><td><b>Sample data only, made-up numbers.</b> Taken from the app's sample shop, Demo Phones, with the locations Mall North, Mall South, Repair Desk and Supercenter Kiosk.</td></tr>
       </tbody></table></div>
