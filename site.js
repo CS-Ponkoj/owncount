@@ -21,6 +21,13 @@
   if (narrow) {
     document.querySelectorAll(".docs-nav details, .manual-toc details").forEach(function (d) { d.removeAttribute("open"); });
   }
+  // Widening the window (or turning a tablet) opens the lists again, since wide screens have no Show button
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(max-width: 1060px)");
+    var reopen = function () { if (!mq.matches) document.querySelectorAll(".docs-nav details, .manual-toc details").forEach(function (d) { d.setAttribute("open", ""); }); };
+    if (mq.addEventListener) mq.addEventListener("change", reopen); else if (mq.addListener) mq.addListener(reopen);
+    window.addEventListener("resize", reopen);
+  }
   // On wide screens the user guide's contents can't be folded
   document.querySelectorAll(".manual-toc summary").forEach(function (s) {
     s.addEventListener("click", function (e) { if (!window.matchMedia("(max-width: 1060px)").matches) e.preventDefault(); });
