@@ -196,6 +196,22 @@ th { font-weight: 600; color: var(--muted); font-size: .9rem; border-bottom-colo
 .pager a:hover { border-color: var(--accent); }
 .pager small { display: block; color: var(--muted); font-size: .85rem; }
 .pager .next { margin-left: auto; text-align: right; }
+/* Complete user guide (made from the Feature Guide) */
+.contents { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 24px; margin: 0 0 28px; }
+.contents .label { font-weight: 600; color: var(--muted); margin: 0 0 8px; font-size: .92rem; }
+.contents ol { list-style: none; padding: 0 !important; margin: 0 !important; }
+.contents > ol { columns: 2; column-gap: 32px; }
+.contents > ol > li { break-inside: avoid; margin: 0 0 10px; }
+.contents > ol > li > a { font-weight: 600; color: var(--ink); }
+.contents ol ol { margin: 4px 0 0 !important; }
+.contents ol ol li { margin: 2px 0; font-size: .93rem; }
+.contents a { text-decoration: none; }
+.contents a:hover { text-decoration: underline; }
+.muted-note { color: var(--muted); font-size: .95rem; }
+.full-guide h3 { font-size: 1.25rem; margin: 40px 0 12px; }
+.full-guide h4 { font: 600 1.02rem/1.4 var(--body); margin: 24px 0 8px; }
+.full-guide td { font-size: .93rem; }
+@media (max-width: 720px) { .contents > ol { columns: 1; } }
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { cursor: pointer; font: 600 1.1rem/1.4 var(--display); letter-spacing: -0.01em; padding: 16px 36px 16px 0; list-style: none; position: relative; }
 .faq summary::-webkit-details-marker { display: none; }

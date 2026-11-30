@@ -17,6 +17,7 @@ GUIDES = [
     ("guides/activity.html", "Fix or undo an entry", "Change, delete and bring back entries from the Activity timeline."),
     ("guides/backup-devices.html", "Backup and a second device", "Google Drive backup, your phone and PC together, and a new phone."),
     ("guides/settings.html", "Settings and old records", "Locations, employees, appearance, importing past months, updating the app."),
+    ("guides/user-guide.html", "Complete user guide", "Every screen, field, button and message in one page, to read through or search."),
 ]
 PAGES = ["index.html", "guides/index.html", "faq.html", "privacy.html", "404.html"] + [g[0] for g in GUIDES]
 NAV = [("guides/index.html", "Guides"), ("faq.html", "FAQ"), ("privacy.html", "Privacy")]

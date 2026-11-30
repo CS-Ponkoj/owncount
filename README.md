@@ -11,7 +11,8 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 | File | What it is |
 |---|---|
 | `index.html` | Home: what OwnCount is, screenshots, where data is kept, how to get it |
-| `guides/*.html` | User guides (the list and order are in `tools/layout.py`) |
+| `guides/*.html` | Short user guides (the list and order are in `tools/layout.py`) |
+| `guides/user-guide.html` | Complete user guide, **made by `tools/build-user-guide.py`** from the app's Feature Guide source. Don't edit by hand |
 | `faq.html` | Questions and answers |
 | `privacy.html` | Privacy policy (linked from Google's consent screen) |
 | `404.html` | Page not found |
@@ -25,4 +26,6 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 
 Preview locally from a folder that holds this repo as `owncount/` (so paths match GitHub Pages), e.g. `python -m http.server`, then open `http://127.0.0.1:8000/owncount/`.
 
-The guides follow the app's Feature Guide (`docs/design/tools/build_feature_guide.py` in the app repo). When a screen or button name changes in the app, update both.
+5. `python tools/build-user-guide.py ../shopledger` rebuilds the complete user guide from `docs/design/tools/build_feature_guide.py` (sections 1 to 10: the user guide and every message). It leaves out the business rules, the feature checklist, the `F1.x` feature tags, and the old prototype screenshots (only `app-*` and `pc-app-*` pictures are used). Run it whenever the Feature Guide PDF is rebuilt, then `tools/layout.py` and `tools/check.py`.
+
+The short guides follow the app's Feature Guide (`docs/design/tools/build_feature_guide.py` in the app repo). When a screen or button name changes in the app, update both.
