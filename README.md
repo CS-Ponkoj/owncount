@@ -26,6 +26,6 @@ This repo's **Releases** are what the app's *Update app* button reads. Website c
 
 Preview locally from a folder that holds this repo as `owncount/` (so paths match GitHub Pages), e.g. `python -m http.server`, then open `http://127.0.0.1:8000/owncount/`.
 
-5. `python tools/build-user-guide.py ../shopledger` rebuilds the complete user guide from `docs/design/tools/build_feature_guide.py` (sections 1 to 10: the user guide and every message). It leaves out the business rules, the feature checklist, the `F1.x` feature tags, and the old prototype screenshots (only `app-*` and `pc-app-*` pictures are used). Run it whenever the Feature Guide PDF is rebuilt, then `tools/layout.py` and `tools/check.py`.
+5. `python tools/build-user-guide.py ../shopledger` rebuilds the complete user guide from `docs/design/tools/build_feature_guide.py` (sections 1 to 10: the user guide and every message). It leaves out the business rules, the feature checklist, the `F1.x` feature tags, and the old prototype screenshots (only `app-*` and `pc-app-*` pictures are used). Run it whenever the Feature Guide PDF is rebuilt, then `tools/layout.py` and `tools/check.py`. While the guide describes a version that isn't released yet, add `--upcoming` (the cover then says it's coming soon); run it again without the flag on release day.
 
 The short guides follow the app's Feature Guide (`docs/design/tools/build_feature_guide.py` in the app repo). When a screen or button name changes in the app, update both.
