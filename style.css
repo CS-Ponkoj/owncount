@@ -144,6 +144,16 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
 .guide-list a:hover h3 { color: var(--accent-text); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .guide-list p { color: var(--muted); font-size: .97rem; margin: 6px 0 0; }
 
+.get { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; }
+.get-main { padding: 32px; }
+.get-side { padding: 32px; border-left: 1px solid var(--line); background: var(--paper); }
+.get h3 { margin-bottom: 8px; }
+.get p { color: var(--muted); }
+.get-side h3 + p { margin-bottom: 24px; }
+.get .btn { margin: 4px 0 12px; }
+.get .small { font-size: .9rem; }
+.steps-small { margin: 20px 0 0; padding-left: 1.3em; color: var(--muted); font-size: .96rem; }
+.steps-small li { margin: 6px 0; }
 .callout { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 32px; display: flex; gap: 24px 32px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .callout h2 { font-size: 1.6rem; }
 .callout p { color: var(--muted); margin: 10px 0 0; max-width: 36em; }
@@ -249,7 +259,9 @@ th { font-weight: 600; color: var(--muted); font-size: .9rem; border-bottom-colo
   .day li, .day li + li { border-left: 0; padding: 0; }
   .screens { grid-template-columns: 1fr 1fr; gap: 16px; }
   .screens figure:nth-child(3) { display: none; }
-  .places { grid-template-columns: 1fr; }
+  .places, .get { grid-template-columns: 1fr; }
+  .get-main, .get-side { padding: 24px; }
+  .get-side { border-left: 0; border-top: 1px solid var(--line); }
   .places > div + div { border-left: 0; border-top: 1px solid var(--line); }
   .guide-list { grid-template-columns: 1fr; }
   .shot { float: none; width: min(280px, 100%); margin: 20px auto; }
