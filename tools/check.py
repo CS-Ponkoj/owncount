@@ -65,6 +65,22 @@ for u in re.findall(r"url\(\"?([^\")]+)", css):
     if not os.path.exists(os.path.join(SITE, u)):
         problems.append(f"style.css: missing {u}")
 
+# Every place the home page names the current version must agree (the download line was missed once: 0.3.1 showed 0.3.0)
+home = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+m = re.search(r'"softwareVersion":\s*"([0-9.]+)"', home)
+if not m:
+    problems.append("index.html: no softwareVersion")
+else:
+    current = m.group(1)
+    for v in re.findall(r'class="get-version">Version ([0-9.]+)', home):
+        if v != current:
+            problems.append(f"index.html: download line says Version {v}, the release is {current}")
+    if not re.search(r'class="get-version">Version ', home):
+        problems.append("index.html: no download version line")
+    news = open(os.path.join(SITE, "whats-new.html"), encoding="utf-8").read()
+    if f"Latest: version {current}" not in news:
+        problems.append(f"whats-new.html: latest version is not {current}")
+
 print(f"{len(pages)} pages checked")
 for x in problems:
     print("PROBLEM", x)
